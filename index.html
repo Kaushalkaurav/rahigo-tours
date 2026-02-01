@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase - Your Journey Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="signin.html" class="logo">rahigo.tours</a>
+            <ul class="nav-links">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="signup.html" class="cta-btn">Sign In</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Book tours, guides, hotels, food & transport - all in one place</p>
+            
+            <div class="search-container">
+                <div class="search-tabs">
+                    <button class="search-tab active">Tour Packages</button>
+                    <button class="search-tab">Hotels</button>
+                    <button class="search-tab">Guides</button>
+                </div>
+                <form class="search-form">
+                    <input type="text" class="search-input" placeholder="Where to?" required>
+                    <input type="date" class="search-input" required>
+                    <input type="number" class="search-input" placeholder="Travelers" min="1" value="2">
+                    <button type="submit" class="search-btn">Search</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <h2>Our Services</h2>
+            <p>Everything you need for a perfect journey</p>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-icon">🧭</div>
+                <h3>Local Guides</h3>
+                <p>Expert local guides who know every corner of your destination</p>
+                <a href="#" class="service-link">Book a Guide →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏨</div>
+                <h3>Hotels & Stays</h3>
+                <p>Handpicked accommodations from budget to luxury properties</p>
+                <a href="#" class="service-link">Find Hotels →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🍽️</div>
+                <h3>Food Delivery</h3>
+                <p>Authentic local cuisine delivered to your doorstep</p>
+                <a href="#" class="service-link">Order Food →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>Transportation</h3>
+                <p>Reliable cabs and car rentals for hassle-free travel</p>
+                <a href="#" class="service-link">Book Cab →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="destinations" id="destinations">
+        <div class="section-header">
+            <h2>Popular Destinations</h2>
+            <p>Trending places travelers love</p>
+        </div>
+        <div class="dest-grid">
+            <div class="dest-card">
+                <div class="dest-img" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23f59e0b%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2260%22 fill=%22white%22>🏖️</text></svg>');">
+                    <span class="dest-badge">Popular</span>
+                </div>
+                <div class="dest-info">
+                    <h3>gwalior</h3>
+                    <p>5 Days • Beach Paradise • Cultural Tours</p>
+                    <div class="dest-price">From &#8377; 1000</div>
+                </div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-img" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%2310b981%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2260%22 fill=%22white%22>🗼</text></svg>');">
+                    <span class="dest-badge">Trending</span>
+                </div>
+                <div class="dest-info">
+                    <h3>Agra</h3>
+                    <p>7 Days • City of Love • Museums & Art</p>
+                    <div class="dest-price">From &#8377; 1000</div>
+                </div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-img" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22><rect fill=%22%23ef4444%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2260%22 fill=%22white%22>🏔️</text></svg>');">
+                    <span class="dest-badge">New</span>
+                </div>
+                <div class="dest-info">
+                    <h3>up coming trip</h3>
+                    <p>6 Days • Mountain Adventure • Skiing</p>
+                    <div class="dest-price">From &#8377; 1000</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <h2>What Travelers Say</h2>
+            <p>Real experiences from real travelers</p>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">SM</div>
+                    <div class="testimonial-info">
+                        <h4>Sarah Miller</h4>
+                        <p>Traveled to Bali</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "Absolutely wonderful experience! The local guide was knowledgeable and friendly. The hotel was exactly as shown. TravelEase made our dream vacation a reality!"
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">JD</div>
+                    <div class="testimonial-info">
+                        <h4>James Davidson</h4>
+                        <p>Traveled to Paris</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "Best travel platform I've used. Everything from booking to the actual trip was seamless. The cab service was reliable and the food delivery feature is genius!"
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">EP</div>
+                    <div class="testimonial-info">
+                        <h4>Emma Peterson</h4>
+                        <p>Traveled to Swiss Alps</p>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "I was hesitant at first, but TravelEase exceeded all expectations. The tour package was well-organized, and having everything in one platform saved so much time!"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TravelEase</h3>
+                <p>Your trusted travel companion for unforgettable journeys around the world.</p>
+                <div class="social-links">
+                    <div class="social-icon">📘</div>
+                    <div class="social-icon">📷</div>
+                    <div class="social-icon">🐦</div>
+                    <div class="social-icon">▶️</div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Tour Packages</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Book Guides</a></li>
+                    <li><a href="#">Hotel Booking</a></li>
+                    <li><a href="#">Food Delivery</a></li>
+                    <li><a href="#">Cab Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>📧 kauravkaushal1@gmail.com</li>
+                    <li>📞 +917974266515</li>
+                    <li>📍goala ka mandir (gwalior)</li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelEase. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>

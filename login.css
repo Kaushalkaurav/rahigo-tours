@@ -1,0 +1,67 @@
+/* ===== PAGE BACKGROUND ===== */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/025/871/549/small/travel-destination-background-and-template-design-with-travel-destinations-and-famous-landmarks-and-attractions-for-tourism-let-s-go-travel-illustration-vector.jpg"); /* 🔁 change image path */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== LOGIN BOX ===== */
+.auth-container {
+    width: 320px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.9); /* slightly transparent */
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* ===== HEADING ===== */
+.auth-container h2 {
+    margin-bottom: 20px;
+}
+
+/* ===== INPUTS ===== */
+.auth-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    
+}
+
+/* ===== BUTTON ===== */
+.auth-container button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.auth-container button:hover {
+    background: #1461b2;
+}
+
+/* ===== LINKS ===== */
+.auth-container a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
